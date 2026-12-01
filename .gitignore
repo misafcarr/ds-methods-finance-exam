@@ -1,0 +1,17 @@
+# Exam datasets (course material, not redistributed)
+*.RData
+*.Rdata
+*.rda
+
+# Saved Keras models
+*.keras
+*.h5
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS
+.DS_Store
