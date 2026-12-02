@@ -1,5 +1,7 @@
 # Data Science Methods in Finance – Take-Home Exam (Dec 2025)
 
+**Full presentation slides:** [ds_exam_presentation.pdf](ds_exam_presentation.pdf)
+
 Full R solution to the take-home exam for *Data Science Methods in Finance* (Tilburg University, MSc Finance – Data Science Applications track), December 2025.
 
 The task: predict a continuous target `y` from 45 predictors (`x1`–`x45`, a mix of numeric and categorical) using a sequence of machine learning methods, compare them on training, cross-validation and out-of-bag error, and finally evaluate on a held-out test set.
